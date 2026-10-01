@@ -34,6 +34,7 @@
 		"angular-scenario": "1.8.3"
 	},
 	"resolutions": {
-		"angular-bootstrap": "~0.13.4"
+		"angular-bootstrap": "~0.13.4",
+		"angular": "1.4.7"
 	}
 }
